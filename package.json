@@ -1,0 +1,11 @@
+{
+  "name": "aws-certipath",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "AWS CertiPath — personalized AWS certification preparation roadmap generator (static site).",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node tests/engineSmoke.mjs"
+  }
+}

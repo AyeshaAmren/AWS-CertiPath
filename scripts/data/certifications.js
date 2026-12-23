@@ -1,0 +1,305 @@
+// All AWS certifications active as of the verification stamp below.
+// Every fact in these entries was taken from the linked official AWS exam guide
+// when it was re-opened and checked. Preparation hours are this project's own
+// estimates and are labeled as such in the UI.
+
+const GUIDE = "https://docs.aws.amazon.com/aws-certification/latest/";
+const CERTSITE = "https://aws.amazon.com/certification/";
+const V = "2026-12";
+
+export const CERTS = [
+  {
+    id: "clf-c02", code: "CLF-C02", name: "AWS Certified Cloud Practitioner",
+    level: "foundational", status: "active", dataComplete: true,
+    summary: "Validates overall understanding of the AWS Cloud, independent of a specific job role.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 50, unscoredQuestions: 15,
+      passingScore: "Scaled score of 700 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Cloud Concepts", weightPercent: 24 },
+      { name: "Security and Compliance", weightPercent: 30 },
+      { name: "Cloud Technology and Services", weightPercent: 34 },
+      { name: "Billing, Pricing, and Support", weightPercent: 12 },
+    ],
+    prereqNote: "Official target candidate: up to 6 months of exposure to AWS Cloud design, implementation or operations; coding, architecture design and troubleshooting are explicitly out of scope.",
+    typicalRoles: ["cloud sales and support", "early-stage cloud career", "business-adjacent cloud literacy"],
+    hoursByProfile: { novice: 45, intermediate: 30, experienced: 15 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "cloud-practitioner-02/cloud-practitioner-02.html", "https://aws.amazon.com/certification/certified-cloud-practitioner/"],
+  },
+  {
+    id: "aif-c01", code: "AIF-C01", name: "AWS Certified AI Practitioner",
+    level: "foundational", status: "active", dataComplete: true,
+    summary: "Validates a foundational understanding of AI concepts and AWS AI tools with a focus on practical business applications.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 50, unscoredQuestions: 15,
+      passingScore: "Scaled score of 700 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Fundamentals of AI and ML", weightPercent: 20 },
+      { name: "Fundamentals of GenAI", weightPercent: 24 },
+      { name: "Applications of Foundation Models", weightPercent: 28 },
+      { name: "Guidelines for Responsible AI", weightPercent: 14 },
+      { name: "Security, Compliance, and Governance for AI Solutions", weightPercent: 14 },
+    ],
+    prereqNote: "Official target candidate: up to 6 months of exposure to AI/ML technologies on AWS; uses but does not build AI/ML solutions.",
+    typicalRoles: ["business users of AI tools", "early AI career explorers"],
+    hoursByProfile: { novice: 50, intermediate: 35, experienced: 20 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "ai-practitioner-01/ai-practitioner-01.html", "https://aws.amazon.com/certification/certified-ai-practitioner/"],
+  },
+  {
+    id: "aib-c01", code: "AIB-C01", name: "AWS Certified AI Business Strategist",
+    level: "business", status: "active", dataComplete: true,
+    summary: "For business professionals who evaluate, champion or scale AI initiatives; validates translating AI capabilities into business outcomes, responsible AI practices and adoption strategy.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      durationMinutes: 130,
+      passingScore: "Scaled score of 700 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "AI Fundamentals and Literacy", weightPercent: 24 },
+      { name: "AI Strategy and Business Value Creation", weightPercent: 28 },
+      { name: "AI Governance and Responsible AI Leadership", weightPercent: 24 },
+      { name: "Business Readiness, Leadership, and AI Transformation", weightPercent: 24 },
+    ],
+    prereqNote: "Official target candidate: business professional working alongside technical teams; no coding or hands-on AWS implementation required, with a recommended baseline of 6 months working with teams adopting AI.",
+    typicalRoles: ["product and program managers", "consultants", "business analysts", "line-of-business leaders"],
+    hoursByProfile: { novice: 40, intermediate: 28, experienced: 18 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "ai-business-strategist-01/ai-business-strategist-01.html", CERTSITE],
+  },
+  {
+    id: "saa-c03", code: "SAA-C03", name: "AWS Certified Solutions Architect - Associate",
+    level: "associate", status: "active", dataComplete: true,
+    summary: "Validates the ability to design secure, resilient, high-performing and cost-optimized solutions based on the AWS Well-Architected Framework.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 50, unscoredQuestions: 15,
+      passingScore: "Scaled score of 720 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Design Secure Architectures", weightPercent: 30 },
+      { name: "Design Resilient Architectures", weightPercent: 26 },
+      { name: "Design High-Performing Architectures", weightPercent: 24 },
+      { name: "Design Cost-Optimized Architectures", weightPercent: 20 },
+    ],
+    prereqNote: "Official target candidate: at least 1 year of hands-on experience designing cloud solutions on AWS.",
+    typicalRoles: ["solutions architect", "cloud engineer moving into design"],
+    hoursByProfile: { novice: 110, intermediate: 80, experienced: 50 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "solutions-architect-associate-03/solutions-architect-associate-03.html", "https://aws.amazon.com/certification/certified-solutions-architect-associate/"],
+  },
+  {
+    id: "dva-c03", code: "DVA-C03", name: "AWS Certified Developer - Associate",
+    level: "associate", status: "active", dataComplete: true,
+    summary: "Validates developing, testing, deploying and debugging AWS cloud-based applications, including AI-assisted development workflows.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 50, unscoredQuestions: 15,
+      passingScore: "Scaled score of 720 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Development with AWS Services", weightPercent: 30 },
+      { name: "Security", weightPercent: 26 },
+      { name: "Testing and Deployment", weightPercent: 22 },
+      { name: "Troubleshooting and Optimization", weightPercent: 22 },
+    ],
+    prereqNote: "Official target candidate: 1 or more years of hands-on experience developing and maintaining applications on AWS; proficiency in at least one high-level language.",
+    typicalRoles: ["application developers", "backend developers moving to cloud"],
+    hoursByProfile: { novice: 100, intermediate: 70, experienced: 45 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "developer-associate-03/developer-associate-03.html", "https://aws.amazon.com/certification/certified-developer-associate/"],
+  },
+  {
+    id: "soa-c03", code: "SOA-C03", name: "AWS Certified CloudOps Engineer - Associate",
+    level: "associate", status: "active", dataComplete: true,
+    summary: "Validates deploying, managing and operating workloads on AWS, including monitoring, networking, continuity and security operations.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 50, unscoredQuestions: 15,
+      passingScore: "Scaled score of 720 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Monitoring, Logging, Analysis, Remediation, and Performance Optimization", weightPercent: 22 },
+      { name: "Reliability and Business Continuity", weightPercent: 22 },
+      { name: "Deployment, Provisioning, and Automation", weightPercent: 22 },
+      { name: "Security and Compliance", weightPercent: 16 },
+      { name: "Networking and Content Delivery", weightPercent: 18 },
+    ],
+    prereqNote: "Official target candidate: 1 year of deployment, management, troubleshooting, networking and security on AWS, plus at least 1 year in a related operations role such as system administrator.",
+    typicalRoles: ["systems administrators", "cloud operations engineers"],
+    hoursByProfile: { novice: 110, intermediate: 80, experienced: 50 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "sysops-administrator-associate-03/sysops-administrator-associate-03.html", "https://aws.amazon.com/certification/certified-cloudops-engineer-associate/"],
+  },
+  {
+    id: "dea-c01", code: "DEA-C01", name: "AWS Certified Data Engineer - Associate",
+    level: "associate", status: "active", dataComplete: true,
+    summary: "Validates implementing data pipelines and data stores and monitoring, troubleshooting and optimizing their cost and performance.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 50, unscoredQuestions: 15,
+      passingScore: "Scaled score of 720 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Data Ingestion and Transformation", weightPercent: 34 },
+      { name: "Data Store Management", weightPercent: 26 },
+      { name: "Data Operations and Support", weightPercent: 22 },
+      { name: "Data Security and Governance", weightPercent: 18 },
+    ],
+    prereqNote: "Official target candidate: equivalent of 2-3 years in data engineering plus 1-2 years of hands-on AWS experience.",
+    typicalRoles: ["data engineers", "analytics platform engineers"],
+    hoursByProfile: { novice: 105, intermediate: 75, experienced: 48 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "data-engineer-associate-01/data-engineer-associate-01.html", "https://aws.amazon.com/certification/certified-data-engineer-associate/"],
+  },
+  {
+    id: "mla-c02", code: "MLA-C02", name: "AWS Certified Machine Learning Engineer - Associate",
+    level: "associate", status: "active", dataComplete: true,
+    summary: "Validates building, operationalizing, deploying and maintaining AI and ML solutions and pipelines on AWS, spanning traditional ML and foundation models.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 50, unscoredQuestions: 15,
+      passingScore: "Scaled score of 720 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Data Preparation for ML and AI", weightPercent: 28 },
+      { name: "ML Model and Foundation Model (FM) Development", weightPercent: 24 },
+      { name: "Deployment and Orchestration of ML and AI Workflows", weightPercent: 24 },
+      { name: "Operating, Monitoring, and Securing ML and AI Solutions", weightPercent: 24 },
+    ],
+    prereqNote: "Official target candidate: at least 1 year using Amazon SageMaker AI, Amazon Bedrock and other AWS services for ML engineering, plus 1 year in a related role such as backend developer, DevOps developer, data engineer or data scientist.",
+    typicalRoles: ["ML engineers", "GenAI application builders"],
+    hoursByProfile: { novice: 100, intermediate: 70, experienced: 45 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html", CERTSITE],
+  },
+  {
+    id: "sap-c03", code: "SAP-C03", name: "AWS Certified Solutions Architect - Professional",
+    level: "professional", status: "active", dataComplete: true,
+    summary: "Validates advanced design of optimized AWS solutions based on the Well-Architected Framework across complex, multi-account organizations.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 65, unscoredQuestions: 10,
+      passingScore: "Scaled score of 750 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Architecture Design and Implementation Built for the Cloud", weightPercent: 25 },
+      { name: "Security, Compliance, and Governance", weightPercent: 25 },
+      { name: "Cost-Optimized Architecture Design", weightPercent: 15 },
+      { name: "Resilience, Migration, and Business Continuity", weightPercent: 15 },
+      { name: "Operational Excellence and Automation", weightPercent: 20 },
+    ],
+    prereqNote: "Official target candidate: 2 or more years designing and implementing cloud solutions on AWS, including multi-account and AI-integrated architectures.",
+    typicalRoles: ["senior solutions architects", "principal cloud designers"],
+    hoursByProfile: { novice: 160, intermediate: 120, experienced: 85 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "solutions-architect-professional-03/solutions-architect-professional-03.html", "https://aws.amazon.com/certification/certified-solutions-architect-professional/"],
+  },
+  {
+    id: "dop-c02", code: "DOP-C02", name: "AWS Certified DevOps Engineer - Professional",
+    level: "professional", status: "active", dataComplete: true,
+    summary: "Validates provisioning, operating and managing distributed application systems on AWS with heavy automation.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 65, unscoredQuestions: 10,
+      passingScore: "Scaled score of 750 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "SDLC Automation", weightPercent: 22 },
+      { name: "Configuration Management and IaC", weightPercent: 17 },
+      { name: "Resilient Cloud Solutions", weightPercent: 15 },
+      { name: "Monitoring and Logging", weightPercent: 15 },
+      { name: "Incident and Event Response", weightPercent: 14 },
+      { name: "Security and Compliance", weightPercent: 17 },
+    ],
+    prereqNote: "Official target candidate: 2 or more years provisioning, operating and managing AWS environments, with software development lifecycle and scripting experience.",
+    typicalRoles: ["DevOps engineers", "platform automation engineers"],
+    hoursByProfile: { novice: 150, intermediate: 115, experienced: 80 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "devops-engineer-professional-02/devops-engineer-professional-02.html", "https://aws.amazon.com/certification/certified-devops-engineer-professional/"],
+  },
+  {
+    id: "aip-c01", code: "AIP-C01", name: "AWS Certified Generative AI Developer - Professional",
+    level: "professional", status: "active", dataComplete: true,
+    summary: "Validates integrating foundation models into applications and workflows: RAG architectures, prompt engineering, agentic solutions, security and production operation of GenAI systems.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 65, unscoredQuestions: 10,
+      passingScore: "Scaled score of 750 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Foundation Model Integration, Data Management, and Compliance", weightPercent: 31 },
+      { name: "Implementation and Integration", weightPercent: 26 },
+      { name: "AI Safety, Security, and Governance", weightPercent: 20 },
+      { name: "Operational Efficiency and Optimization for GenAI Applications", weightPercent: 12 },
+      { name: "Testing, Validation, and Troubleshooting", weightPercent: 11 },
+    ],
+    prereqNote: "Official target candidate: 2 or more years building production-grade applications on AWS or open-source technologies, plus 1 year of hands-on GenAI implementation.",
+    typicalRoles: ["GenAI application developers", "AI integration engineers"],
+    hoursByProfile: { novice: 140, intermediate: 105, experienced: 75 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "ai-professional-01/ai-professional-01.html", "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/"],
+  },
+  {
+    id: "ans-c01", code: "ANS-C01", name: "AWS Certified Advanced Networking - Specialty",
+    level: "specialty", status: "active", dataComplete: true,
+    summary: "Validates designing, implementing, managing and securing AWS and hybrid network architectures at scale.",
+    examDetails: {
+      questionFormat: "Multiple choice and multiple response",
+      scoredQuestions: 50, unscoredQuestions: 15,
+      passingScore: "Scaled score of 750 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Network Design", weightPercent: 30 },
+      { name: "Network Implementation", weightPercent: 26 },
+      { name: "Network Management and Operation", weightPercent: 20 },
+      { name: "Network Security, Compliance, and Governance", weightPercent: 24 },
+    ],
+    prereqNote: "Official target candidate: 5 or more years of networking experience with 2 or more years of cloud and hybrid networking.",
+    typicalRoles: ["network engineers", "cloud network specialists"],
+    hoursByProfile: { novice: 130, intermediate: 95, experienced: 65 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "advanced-networking-specialty-01/advanced-networking-specialty-01.html", "https://aws.amazon.com/certification/certified-advanced-networking-specialty/"],
+  },
+  {
+    id: "scs-c03", code: "SCS-C03", name: "AWS Certified Security - Specialty",
+    level: "specialty", status: "active", dataComplete: true,
+    summary: "Validates securing AWS workloads and applications, including data protection, identity at scale, detection and incident response.",
+    examDetails: {
+      questionFormat: "Multiple choice, multiple response, ordering and matching",
+      scoredQuestions: 50, unscoredQuestions: 15,
+      passingScore: "Scaled score of 750 out of 1000 (per the official exam guide)",
+    },
+    domains: [
+      { name: "Detection", weightPercent: 16 },
+      { name: "Incident Response", weightPercent: 14 },
+      { name: "Infrastructure Security", weightPercent: 18 },
+      { name: "Identity and Access Management", weightPercent: 20 },
+      { name: "Data Protection", weightPercent: 18 },
+      { name: "Security Foundations and Governance", weightPercent: 14 },
+    ],
+    prereqNote: "Official target candidate: equivalent of 3-5 years of experience securing cloud solutions.",
+    typicalRoles: ["cloud security engineers", "security architects"],
+    hoursByProfile: { novice: 120, intermediate: 90, experienced: 62 },
+    verifiedAsOf: V,
+    sources: [GUIDE + "security-specialty-03/security-specialty-03.html", "https://aws.amazon.com/certification/certified-security-specialty/"],
+  },
+
+  // Replaced exam versions: shown in the UI as redirects, never roadmapped.
+  { id: "dva-c02", code: "DVA-C02", name: "AWS Certified Developer - Associate (older version)", level: "associate", status: "retired", upgradedTo: "dva-c03", summary: "Replaced by DVA-C03; the official exam guide states registration for DVA-C03 opened October 27, 2026 and the DVA-C02 version ended November 30, 2026.", verifiedAsOf: V, sources: [CERTSITE] },
+  { id: "soa-c02", code: "SOA-C02", name: "AWS Certified SysOps Administrator - Associate (older version)", level: "associate", status: "retired", upgradedTo: "soa-c03", summary: "Replaced by the CloudOps Engineer - Associate exam published as SOA-C03.", verifiedAsOf: V, sources: [CERTSITE] },
+  { id: "sap-c02", code: "SAP-C02", name: "AWS Certified Solutions Architect - Professional (older version)", level: "professional", status: "retired", upgradedTo: "sap-c03", summary: "Replaced by the Solutions Architect - Professional exam published as SAP-C03.", verifiedAsOf: V, sources: [CERTSITE] },
+];
+
+export function findCert(id) {
+  return CERTS.find((c) => c.id === id) || null;
+}
+
+export function activeCerts() {
+  return CERTS.filter((c) => c.status === "active");
+}
